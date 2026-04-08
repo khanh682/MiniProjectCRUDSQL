@@ -1,0 +1,23 @@
+﻿
+@model MiniProjectSQL.Models.Product
+@{
+    ViewData["Title"] = "Sửa sản phẩm";
+}
+<h2>Sửa sản phẩm</h2>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id"/>
+
+    <div>
+        <label asp-for="Name">Tên sản phẩm</label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Price">Tên sản phẩm</label>
+        <input asp-for="Price" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+    <button type="submit">Lưu Thay Đổi</button>
+    <a asp-action="Index">Quay lại</a>
+</form>
+
