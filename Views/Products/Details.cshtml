@@ -1,0 +1,27 @@
+﻿
+@model MiniProjectSQL.Models.Product
+@{
+ViewData["Title"] = "Chi tiết sản phẩm";
+}
+<h2>Chi tiết sản phẩm</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tên sản phẩm</th>
+            <th>Giá sản phẩm</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+            <tr>
+                <td>@Model.Id</td>
+                <td>@Model.Name</td>
+                <td>@Model.Price.ToString("C")</td>
+                <td>
+                    <a asp-action="Index">Quay lại</a> |
+                </td>
+            </tr>
+        
+    </table>
